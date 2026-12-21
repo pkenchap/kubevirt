@@ -72,6 +72,7 @@ pkg/virtctl/credentials
 pkg/virtctl/scp
 pkg/virtctl/ssh
 pkg/virtctl/template
+pkg/virtctl/templates
 pkg/virtctl/testing
 pkg/virtctl/version
 pkg/virt-handler/cgroup/constants
@@ -98,6 +99,7 @@ pkg/virt-launcher/virtwrap/statsconv/util
 pkg/virt-launcher/virtwrap/storage/diskdriver
 pkg/vmitrait
 pkg/vsock
+staging/src/kubevirt.io/client-go/subresources
 tests/compute
 tests/conformance
 tests/console
