@@ -2,8 +2,7 @@ pkg/apimachinery/wait
 pkg/certificates/bootstrap
 pkg/cloud-init
 pkg/config
-pkg/downwardmetrics/scraper
-pkg/downwardmetrics/vhostmd/api
+pkg/downwardmetrics
 pkg/dra
 pkg/ephemeral-disk
 pkg/ephemeral-disk-utils
@@ -11,6 +10,7 @@ pkg/filewatcher
 pkg/grpcserver
 pkg/handler-launcher-com/cmd
 pkg/handler-launcher-com/notify
+pkg/healthz
 pkg/hooks
 pkg/hypervisor
 pkg/ignition
@@ -39,6 +39,7 @@ pkg/storage/virtiofs
 pkg/storage/vmispec
 pkg/storage/volumepath
 pkg/synchronizer-com
+pkg/tpm
 pkg/unsafepath
 pkg/util/cluster
 pkg/util/gvk

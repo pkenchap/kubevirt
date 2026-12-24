@@ -1565,7 +1565,7 @@ func (l *LibvirtDomainManager) getGPUDevices(vmi *v1.VirtualMachineInstance) ([]
 	if err != nil {
 		return nil, err
 	}
-	gpuDRAHostDevices, err := dra.CreateDRAGPUHostDevices(vmi, drautil.DefaultMetadataBasePath)
+	gpuDRAHostDevices, err := dra.CreateDRAGPUHostDevices(vmi, drautil.ContainerMetadataReader{})
 	if err != nil {
 		return nil, err
 	}
@@ -1732,7 +1732,7 @@ func (l *LibvirtDomainManager) generateConverterContext(vmi *v1.VirtualMachineIn
 		}
 		c.GenericHostDevices = genericHostDevices
 
-		genericDRAHostDevices, err := dra.CreateDRAHostDevices(vmi, drautil.DefaultMetadataBasePath)
+		genericDRAHostDevices, err := dra.CreateDRAHostDevices(vmi, drautil.ContainerMetadataReader{})
 		if err != nil {
 			return nil, err
 		}
@@ -2104,7 +2104,6 @@ func (l *LibvirtDomainManager) lookupOrCreateVirDomain(
 		return nil, err
 	}
 
-	l.metadataCache.UID.Set(vmi.UID)
 	l.metadataCache.GracePeriod.Set(
 		api.GracePeriodMetadata{DeletionGracePeriodSeconds: gracePeriodSeconds(vmi)},
 	)
